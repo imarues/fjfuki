@@ -1,0 +1,84 @@
+{
+  "bundle": "com.chocoMulti",
+  "title": "ChocoMulti",
+  "version": "2.1.0",
+  "donationAddress": "",
+  "sections": [
+    {
+      "title": "Instagram",
+      "rows": [
+        {"title":"SCInsta","subtitle":"فتح إعدادات SCInsta","icon":"camera","switchKey":"enableSCInsta","exclusiveGroup":"instagram","action":"presentSCInsta"},
+        {"title":"BHInsta","subtitle":"فتح إعدادات BHInsta","icon":"camera.fill","switchKey":"enableBHInsta","exclusiveGroup":"instagram","action":"presentBHInsta"},
+        {"title":"Rocket","subtitle":"فتح إعدادات Rocket","icon":"bolt.fill","switchKey":"enableRocket","exclusiveGroup":"instagram","action":"presentRocket"},
+        {"title":"Regram","subtitle":"اختيار Regram أو النسخة الأصلية","icon":"arrow.2.squarepath","switchKey":"enableRegramCrack","exclusiveGroup":"instagram","action":"presentRegram"},
+        {"title":"ACInsta","subtitle":"فتح إعدادات ACInsta","icon":"gearshape.2","switchKey":"enableACInsta","exclusiveGroup":"instagram","action":"openACInsta"},
+        {"title":"INKiller","subtitle":"فتح INKiller","icon":"wand.and.stars","switchKey":"enableINKiller","exclusiveGroup":"instagram","action":"openINKiller"}
+      ]
+    },
+    {
+      "title": "TikTok",
+      "rows": [
+        {"title":"BH TikTok++","subtitle":"فتح BH TikTok Plus Plus","icon":"music.note","switchKey":"enableBHTikTok","exclusiveGroup":"tiktok","action":"openBHPlusPlus"},
+        {"title":"AC TikTok","subtitle":"فتح AC TikTok","icon":"music.mic","switchKey":"enableACTikTok","exclusiveGroup":"tiktok","action":"openACTikTok"},
+        {"title":"Dark TikTok","subtitle":"فتح Dark TikTok","icon":"moon.fill","switchKey":"enableDarkTik","exclusiveGroup":"tiktok","action":"openDarkTik"},
+        {"title":"YTKiller","subtitle":"فتح YTKiller","icon":"xmark.circle","switchKey":"enableYTKiller","exclusiveGroup":"tiktok","action":"openYTKiller"}
+      ]
+    },
+    {
+      "title": "Twitter / X",
+      "rows": [
+        {"title":"BHTwitter NF","subtitle":"تحميل BHTwitterNF عند التفعيل","icon":"bubble.left.and.bubble.right","switchKey":"enableBHTwitterNF","dylibs":["/Library/MobileSubstrate/DynamicLibraries/BHTwitterNF.dylib"]},
+        {"title":"Nyx Beta","subtitle":"تحميل NyxBeta عند التفعيل","icon":"star.fill","switchKey":"enableNyxBeta","dylibs":["/Library/MobileSubstrate/DynamicLibraries/NyxBeta.dylib"]}
+      ]
+    },
+    {
+      "title": "YouTube",
+      "rows": [
+        {"title":"YT Reborn","subtitle":"فتح YT Reborn","icon":"play.rectangle","switchKey":"enableYTReborn","action":"openYTReborn"},
+        {"title":"uYou","subtitle":"فتح إعدادات uYou","icon":"arrow.down.circle","switchKey":"enableUYou","action":"openuYou"},
+        {"title":"YTLite","subtitle":"فتح إعدادات YTLite","icon":"play.tv","switchKey":"enableYTLite","action":"openYTLite"}
+      ]
+    },
+    {
+      "title": "ChocoMulti",
+      "rows": [
+        {"title":"Extra Settings","subtitle":"إعدادات العنوان واللون والمزايا المتقدمة","icon":"slider.horizontal.3","action":"showExtraSettings"},
+        {"title":"Help","subtitle":"شرح سريع للوظائف","icon":"questionmark.circle","action":"showHelp"},
+        {"title":"Donation","subtitle":"دعم المشروع","icon":"heart.fill","action":"showDonationView"}
+      ]
+    },
+    {
+      "title": "Configuration",
+      "rows": [
+        {"title":"Import Config","subtitle":"استيراد إعدادات JSON","icon":"square.and.arrow.down","action":"importConfig"},
+        {"title":"Export Config","subtitle":"تصدير إعدادات ChocoMulti الحالية","icon":"square.and.arrow.up","action":"exportConfig"},
+        {"title":"Clear Cache","subtitle":"مسح ملفات الكاش الخاصة بالمشروع","icon":"trash","action":"clearCache","destructive":true},
+        {"title":"Reset Config","subtitle":"إرجاع كل الإعدادات للوضع الافتراضي","icon":"arrow.counterclockwise","action":"resetConfig","destructive":true}
+      ]
+    }
+  ],
+  "ExtraSettings": [
+    {
+      "sectionTitle": "Appearance",
+      "rows": [
+        {"title":"Custom title","subtitle":"تغيير اسم اللوحة الرئيسية","icon":"textformat","switchKey":"customChocoTitle","action":"customTitle"},
+        {"title":"Custom color","subtitle":"اختيار لون الواجهة","icon":"paintpalette","action":"customColor"},
+        {"title":"Compact mode","subtitle":"تقليل ارتفاع عناصر القائمة","icon":"rectangle.compress.vertical","switchKey":"compactMode"},
+        {"title":"Dark mode","subtitle":"فرض المظهر الداكن للوحة","icon":"moon.fill","switchKey":"forceDarkMode"}
+      ]
+    },
+    {
+      "sectionTitle": "Behavior",
+      "rows": [
+        {"title":"Exclusive mode","subtitle":"عند تشغيل خيار، أوقف الخيارات المتعارضة","icon":"checkmark.square","switchKey":"exclusiveMode","exclusiveKey":"exclusiveMode"},
+        {"title":"Load on startup","subtitle":"تحميل dylib المفعلة مباشرة عند بدء العملية","icon":"bolt.circle","switchKey":"loadOnStartup"}
+      ]
+    },
+    {
+      "sectionTitle": "About",
+      "rows": [
+        {"title":"Version","subtitle":"2.1.0","icon":"info.circle"}
+      ]
+    }
+  ]
+}
